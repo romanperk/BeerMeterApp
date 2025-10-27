@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "BeerMeter",
+    "slug": "beermeter-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "description": "Track your pub expenses and collaborate with friends",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ff9800"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.romanperk.beermeter"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ff9800"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.romanperk.beermeter"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
